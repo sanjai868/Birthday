@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <!-- Closed journal -->
+  <div id="intro">
+    <div class="cover">
+      <p class="label">Happy Birthday Sweetheart</p>
+      <h2> <span data-name>Shafeeda</span> &hearts;</h2>
+      <button id="openBtn" class="btn">open me</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Spread 1 -->
+    <div class="spread">
+      <section class="page">
+        <p class="label reveal" id="date"></p>
+        <h1 class="reveal">Happy Birthday,<br><em data-name>Shafeeda</em></h1>
+        <figure class="photo left reveal">
+          <div class="frame"><img src="photos/1st.jpg" alt="Memory 1"></div>
+          <figcaption>where it started</figcaption>
+        </figure>
+        <p class="note reveal">Another year of you. That's worth keeping in a book.</p>
+      </section>
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <section class="page">
+        <figure class="photo right reveal">
+          <div class="frame"><img src="photos/2nd.jpg" alt="Memory 2"></div>
+          <figcaption>that day</figcaption>
+        </figure>
+        <div class="row reveal"><svg class="flower" viewBox="0 0 100 180" aria-hidden="true">
+            <path d="M50 40 Q40 110 52 178 M46 110 Q20 105 16 82 M47 135 Q75 128 82 105" fill="none" stroke="#56633b" stroke-width="3"/>
+            <g fill="#e8b92e"><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(0 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(36 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(72 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(108 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(144 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(180 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(216 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(252 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(288 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(324 50 40)"/></g><circle cx="50" cy="40" r="10" fill="#6b4a22"/>
+          </svg><p class="note">my favourite place is next to you</p></div>
+        <figure class="photo left reveal">
+          <div class="frame"><img src="photos/3rd.jpg" alt="Memory 3"></div>
+          <figcaption>my favourite smile</figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <!-- Spread 2 -->
+    <div class="spread">
+      <section class="page">
+        <h2 class="reveal">a short letter</h2>
+        <article class="letter reveal">
+          <p id="letterText"></p>
+          <p class="sign">yours, <span id="from">Sanju</span></p>
+        </article>
+        <span class="heart" aria-hidden="true">&hearts;</span>
+      </section>
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <section class="page">
+        <figure class="photo right reveal">
+          <div class="frame"><img src="photos/4th.jpg" alt="Memory 4"></div>
+          <figcaption>us, always</figcaption>
+        </figure>
+        <p class="note reveal">more pages to fill together</p>
+        <div class="row reveal"><svg class="flower" viewBox="0 0 100 180" aria-hidden="true">
+            <path d="M50 40 Q40 110 52 178 M46 110 Q20 105 16 82 M47 135 Q75 128 82 105" fill="none" stroke="#56633b" stroke-width="3"/>
+            <g fill="#8e5a86"><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(0 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(36 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(72 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(108 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(144 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(180 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(216 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(252 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(288 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(324 50 40)"/></g><circle cx="50" cy="40" r="10" fill="#e8b92e"/>
+          </svg><svg class="flower" viewBox="0 0 100 180" aria-hidden="true">
+            <path d="M50 40 Q40 110 52 178 M46 110 Q20 105 16 82 M47 135 Q75 128 82 105" fill="none" stroke="#56633b" stroke-width="3"/>
+            <g fill="#f6f0e3"><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(0 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(36 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(72 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(108 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(144 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(180 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(216 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(252 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(288 50 40)"/><ellipse cx="50" cy="22" rx="7" ry="17" transform="rotate(324 50 40)"/></g><circle cx="50" cy="40" r="10" fill="#c98a2b"/>
+          </svg></div>
+      </section>
+    </div>
+
+    <!-- Balloons -->
+    <div class="spread">
+      <section class="page">
+        <h2 class="reveal">pop a balloon</h2>
+        <p class="note reveal">six of them, six things I mean</p>
+        <div class="balloons"><button class="balloon" style="--c:#a63d40;--d:-0.0s" data-i="0" aria-label="Pop balloon 1"><span></span></button><button class="balloon" style="--c:#d9a5a0;--d:-0.7s" data-i="1" aria-label="Pop balloon 2"><span></span></button><button class="balloon" style="--c:#e0ad3b;--d:-1.4s" data-i="2" aria-label="Pop balloon 3"><span></span></button></div>
+      </section>
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <section class="page">
+        <div class="balloons"><button class="balloon" style="--c:#8e5a86;--d:-2.0999999999999996s" data-i="3" aria-label="Pop balloon 4"><span></span></button><button class="balloon" style="--c:#6f8a70;--d:-2.8s" data-i="4" aria-label="Pop balloon 5"><span></span></button><button class="balloon" style="--c:#5d7391;--d:-3.5s" data-i="5" aria-label="Pop balloon 6"><span></span></button></div>
+        <p class="note reveal" id="popCount">0 of 6 popped</p>
+      </section>
+    </div>
+
+    <!-- Reasons -->
+    <div class="spread">
+      <section class="page">
+        <h2 class="reveal">things I love</h2>
+        <p class="note reveal">tap a card to turn it over</p>
+        <button class="flip reveal" aria-pressed="false"><span class="front">your laugh</span><span class="back">It can fix a bad day before you even notice.</span></button>
+        <button class="flip reveal" aria-pressed="false"><span class="front">your heart</span><span class="back">You care about people even when nobody is watching.</span></button>
+      </section>
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <section class="page">
+        <button class="flip reveal" aria-pressed="false"><span class="front">your stubbornness</span><span class="back">Yes, even that. You don't give up on what matters.</span></button>
+        <button class="flip reveal" aria-pressed="false"><span class="front">your silence</span><span class="back">Sitting quietly with you still feels like enough.</span></button>
+        <button class="flip reveal" aria-pressed="false"><span class="front">just you</span><span class="back">No list was ever going to be long enough.</span></button>
+      </section>
+    </div>
+
+    <!-- More memories -->
+    <div class="spread">
+      <section class="page">
+        <figure class="photo left reveal">
+          <div class="frame"><img src="photos/5th.jpg" alt="Memory 5"></div>
+          <figcaption>a small day, a big memory</figcaption>
+        </figure>
+        <p class="note reveal">I'd live this one again</p>
+      </section>
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <section class="page">
+        <figure class="photo right reveal">
+          <div class="frame"><img src="photos/6th.jpg" alt="Memory 6"></div>
+          <figcaption>still my favourite view</figcaption>
+        </figure>
+        <p class="note reveal">next year: new places, same two people</p>
+      </section>
+    </div>
+
+    <!-- Wish -->
+    <div class="spread">
+      <section class="page">
+        <h2 class="reveal">make a wish</h2>
+        <p class="note reveal" id="cakeHint">Tap each flame to blow it out.</p>
+      </section>
+      <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <section class="page">
+        <div class="cake reveal">
+          <div class="candles">
+            <div class="candle"><button class="flame" aria-label="Blow out candle 1"></button></div>
+            <div class="candle"><button class="flame" aria-label="Blow out candle 2"></button></div>
+            <div class="candle"><button class="flame" aria-label="Blow out candle 3"></button></div>
+          </div>
+          <div class="tier top"></div>
+          <div class="tier bottom"></div>
+          <div class="plate"></div>
+        </div>
+        <button id="celebrateBtn" class="btn reveal">celebrate again</button>
+      </section>
+    </div>
+  </main>
+
+  <button id="musicBtn" class="btn" aria-pressed="false">&#9835; music off</button>
+
+  <div id="quoteBox" role="dialog" aria-modal="true" aria-labelledby="quoteText" hidden>
+    <div class="quote-card">
+      <p id="quoteText"></p>
+      <button id="closeQuote" class="btn">keep it</button>
+    </div>
+  </div>
+
+  <audio id="song" src="music.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
